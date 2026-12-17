@@ -1,0 +1,568 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Bokor&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Konkhmer+Sleokchher&family=Koulen&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Battambang";
+}
+
+:root{
+    --color-red:crimson;
+    --color-blue:dodgerblue;
+    --color-yellow:rgb(230, 203, 49);
+    --color-pink:rgb(238, 72, 174);
+    --color-green:rgb(18, 158, 18);
+}
+
+header{
+width: 100%;
+background-color: black;
+padding-block: 15px;
+
+}
+
+header img{ 
+    object-fit: cover;
+}
+
+header .head{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+menu{
+    width: 100%;
+    background-color: rgb(238, 10, 32);
+}
+
+menu .menu-bar{
+   width: 80%;
+   margin: 0 auto;
+}
+
+menu .menu-bar ul{
+    display: flex;
+    list-style: none;
+
+}
+
+menu .menu-bar ul li a{
+text-decoration: none;
+color: white;
+opacity: 0.8;
+transition: all 0.4;
+font-size: 19px;
+font-weight: bold;
+padding: 13px 18px ;
+display: block;
+}
+
+menu .menu-bar ul li:first-child a{
+    opacity: 1;
+    background-color: rgb(194, 24, 24);
+}
+
+menu .menu-bar ul li a:hover{
+    opacity: 1;
+}
+
+main{
+    width: 80%;
+    margin: 15px auto;
+    height: 510px;
+    display: flex;
+    justify-content: space-between;
+}
+
+main .box-news{
+    width: 71%;
+    height: 100%;
+    display: flex;
+}
+
+main .box-news .news-left{
+    width: 57%;
+    height: 100%;
+}
+
+main .box-news .news-right{
+    width: 43%;
+    height: 100%;
+}
+
+main .box-news .box{
+    width: 100%;
+    height: 50%;
+    position: relative;
+    overflow: hidden;
+}
+
+main .box-news .box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+
+main .box-news .box  .dark{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color:rgba(0, 0, 0, 0.363); 
+    transition: all 0.4s;
+}
+
+main .box-news .box:hover .dark{
+  background-image: linear-gradient(rgba(255, 255, 255, 0),black 70%);
+}
+
+main .box-news .box h3{
+    position: absolute;
+    top:60%;
+    padding-inline: 15px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.4s;
+}
+
+main .box-news .box:hover h3{
+    top:30%;
+    color: crimson;
+}
+
+main .box-news .box span{
+    padding-inline: 15px;
+    position: absolute;
+    top:90%;
+    opacity:0;
+    color: white;
+     transition: all 0.4s;
+     overflow: hidden;
+   display: -webkit-box;
+   -webkit-line-clamp: 3; 
+           line-clamp: 3; 
+   -webkit-box-orient: vertical;
+}
+
+main .box-news .box:hover span{
+    top:55%;
+    opacity: 0.9;
+}
+
+main .box-news .box .date{
+    width: 100%;
+    display: flex;
+    height: 45px;
+    position: absolute;
+    bottom: 0;
+    color: white;
+    font-size: 14px;
+    align-items: center;
+    padding:15px;
+}
+
+main .box-news .box .path{
+    padding: 7px 15px;
+    padding-right: 25px;
+    background-color:var(--color-yellow);
+    color: white;
+    font-size: 14px;
+    position: absolute;
+    top: 10px;
+    clip-path: polygon(0 0, 83% 0, 100% 100%, 0% 100%);
+}
+
+main .box-ads{
+    width: 28%;
+    height: 100%;
+}
+
+main .box-ads .item-ads{
+    width: 100%;
+    height: 49%;
+}
+
+main .box-ads .item-ads a{
+width: 100%;
+height: 100%;
+display: block;
+}
+
+main .box-ads .item-ads a img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+main .box-ads .center{
+    width: 100%;
+    height: 2%;
+}
+
+section{
+    width: 80%;
+    margin: 0 auto;
+
+}
+
+section .path{
+    padding: 10px 18px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 17px;
+    clip-path: polygon(0 0, 83% 0, 100% 100%, 0% 100%);
+}
+
+section .video{
+    height: 680px;
+    border-top: 3px solid var(--color-red);
+    margin-bottom: 15px;
+    padding: 17px 30px 3px 30px;
+    box-shadow: 2px 2px 4px #ccc;
+    border-left: thin solid #ccc;
+}
+
+section .video .box-top{
+    width: 100%;
+    height: 41%;
+    display: flex;
+    justify-content: space-between;
+}
+
+section .video .box-top .box{
+    width: 33%;
+    height: 100%;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+
+section .video .box-top .box .img{
+    width: 100%;
+    height:68%;
+    background-color: black;
+}
+
+section .video .box-top .box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s;
+}
+
+section .video .box-top .box:hover img{
+    transform: scaleY(0.97);
+} 
+
+section .video .box-top .box .txt{
+    width: 100%;
+    height: 32%;
+   
+}
+
+section .video .box-top .box .txt span{
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    display: inline-block;
+    overflow: hidden;
+   display: -webkit-box;
+   -webkit-line-clamp: 2; 
+           line-clamp: 2; 
+   -webkit-box-orient: vertical;
+}
+
+section .video .center{
+    height: 1%;
+    width: 100%
+
+}
+
+section .video .box-bottom{
+    width: 100%;
+    height: 58%;
+}
+
+section .video .box-bottom .box-left{
+    width: 66%;
+    height: 100%;
+}
+
+section .video .box-bottom .box-left .center{
+    width: 100%;
+    height: 2%;
+}
+
+section .video .box-bottom .box-left .content{
+    width: 100%;
+    height: 49%;
+    display: flex;
+    justify-content: space-between;
+    
+   
+}
+
+section .video .box-bottom .box-left .content .box{
+    width: 23%;
+    height: 100%;
+    cursor: pointer;
+}
+
+section .video .box-bottom .box-left .content .box .img{
+    width: 100%;
+    height: 55%;
+    background-color: black;
+}
+
+section .video .box-bottom .box-left .content .box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s;
+}
+
+section .video .box-bottom .box-left .content .box:hover img{
+    transform: scaleY(0.97);
+}
+
+section .video .box-bottom .box-left .content .box .txt{
+    width: 100%;
+    height: 45%;
+}
+
+section .video .box-bottom .box-left .content .box .txt span{
+    display: inline-block;
+    font-size: 15px;
+    margin-top: 6px;
+   display: -webkit-box;
+   -webkit-line-clamp: 3; 
+           line-clamp: 3; 
+   -webkit-box-orient: vertical;
+    
+}
+
+section .video .box-bottom .box-right{
+    width: 32%;
+     height: 100%;
+}
+
+
+section .cotegory{
+    overflow: hidden;
+    height: 380px;
+    margin-bottom: 15px;
+    padding: 17px 30px 3px 30px;
+    box-shadow: 2px 2px 4px #ccc;
+    border-left: thin solid #ccc;
+    display: flex;
+    justify-content: space-between;
+}
+
+section .cotegory .box-left{
+    width: 32%;
+    height: 100%;
+
+}
+
+section .cotegory .box-left .box{
+    width: 100%;
+    height: 55%;
+    cursor: pointer;
+}
+
+section .cotegory .box-left .box .img{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(20, 20, 17);
+}
+
+section .cotegory .box-left .box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s;
+}
+
+section .cotegory .box-left .box .txt{
+    width: 100%;
+}
+
+section .cotegory .box-left .box .txt span{
+   padding: 13px;
+   padding-bottom: 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+   display: inline-block;
+   overflow: hidden;
+    display: -webkit-box;
+   -webkit-line-clamp: 4; 
+           line-clamp: 4; 
+   -webkit-box-orient: vertical;
+}
+
+section .cotegory .box-left .box:hover img{
+    transform: scaleY(0.97);
+}
+
+section .cotegory .box-right{
+    width: 66%;
+    height: 100%;
+}
+
+section .cotegory .box-right .content{
+    width: 100%;
+    height: 49%;
+    display: flex;
+    justify-content: space-between;
+}
+
+section .cotegory .box-right .content .box{
+width: 23.5%;
+height: 100%;
+cursor: pointer;
+}
+
+section .cotegory .box-right .content .box .img{
+    width: 100%;
+    height: 55%;
+    background-color: black;
+}
+
+section .cotegory .box-right .content .box  img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s;
+}
+
+section .cotegory .box-right .content .box:hover img{
+    transform: scaleY(0.97);
+}
+
+section .cotegory .box-right .content .box .txt{
+    width: 100%;
+    height: 45%;
+}
+
+section .cotegory .box-right .center{
+    height: 2%;
+    width: 100%;
+}
+
+
+footer{
+    width: 100%;
+    background-color: black;
+}
+
+footer .container{
+    width: 80%;
+    margin: 0 auto;
+    padding: 35px 0 45px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .container .box{
+    width: 29%;
+}
+
+footer .container .box img{
+    width: 40%;
+}
+
+footer .container .box span{
+    color: #fff;
+    display: block;
+    font-size: 14px;
+    opacity: 0.75;
+    margin-bottom: 10px;
+}
+
+footer .container .box a{
+     color: #fff;
+   
+   text-decoration: none;
+    opacity: 0.75;
+    transition: all 0.3s;
+}
+
+footer .container .box a:hover{
+    opacity: 1;
+}
+
+footer .container .box  b{
+    opacity: 0.9;
+    color: #fff;
+}
+
+footer .container .box-middle{
+    width: 38%;
+}
+
+footer .container .box-middle span{
+    color: #fff;
+    opacity: 0.75;
+}
+
+footer .container .box-middle a{
+    color: #fff;
+    opacity: 0.75;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+footer .container .box-middle a:hover{
+    opacity: 0.95;
+}
+
+footer .container h2{
+    opacity: 0.8;
+    color: #fff;
+}
+
+footer .container .box-middle .all-logo{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+footer .container .box-middle .all-logo img{
+    padding: 2px;
+    font-size: large;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+footer .container .box{
+width: 60%;
+margin-left: 30px;
+padding-left: 30px;
+
+}
+
+footer .container .box .social{
+width: 100%;
+margin-top: 10px;
+}
+
+footer .container .box .social a{
+    font-size: 22px;
+    transition: all 0.3s;
+   
+}
+
+footer .container .box .social:hover a{
+    opacity: 0.95;
+}
+
